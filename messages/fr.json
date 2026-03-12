@@ -1,0 +1,10 @@
+{
+  "HomePage": {
+    "title": "Bonjour le monde!",
+    "description": "Bienvenue sur notre site web multilingue. Ceci est la page d'accueil."
+  },
+    "AboutPage": {
+        "title": "À propos de nous",
+        "description": "Ceci est la page À propos. Ici, vous pouvez en savoir plus sur notre entreprise et notre équipe."
+    }
+}

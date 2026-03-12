@@ -1,0 +1,10 @@
+{
+  "HomePage": {
+    "title": "Hello world!",
+    "description": "Welcome to our multi-language website. This is the home page."
+  },
+    "AboutPage": {
+        "title": "About Us",
+        "description": "This is the about page. Here you can learn more about our company and team."
+    }
+}
